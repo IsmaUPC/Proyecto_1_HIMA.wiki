@@ -8,7 +8,7 @@ U.N. Squadron
 
 ## The team
 
-
+FOTO
 
 Alejandro Moreno
 * JandroK<br/>
