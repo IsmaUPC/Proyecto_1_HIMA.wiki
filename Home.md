@@ -1,8 +1,14 @@
-### Welcome to the Proyecto_1_HIMA wiki!
+# 4H.D (Four Headed Dragon)
 
+## Project 1
 ![](https://lh3.googleusercontent.com/proxy/2Cpvg54VV_5OshHHPvBkAj4gw0TWu6dyCQuPiZOOCDAsRF3HCqF_AHlRlTNKkN0gd9IszgRyqqL_y-Erq9aVoPrgZE-0A5NnvMKm0HiOOlQa)
 
-# The team
+U.N. Squadron
+
+
+## The team
+
+
 
 Alejandro Moreno
 * JandroK<br/>
@@ -16,7 +22,7 @@ Mario Hernandez
 Enric Morales 
 * enricmc19<br/>
 
-# Index
+## Index
 
 1. [Art](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/Art)
 2. [Design](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/Design)
