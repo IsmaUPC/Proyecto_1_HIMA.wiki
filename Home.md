@@ -19,8 +19,8 @@ Enric Morales
 # Index
 
 Home
-1. Art
-2. Design
-3. General analysis
-4. Music
-5. UI
+1. [Art](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/Art)
+2. [Design](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/Design)
+3. [General analysis](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/General analysis)
+4. [Music ](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/Music )
+5. [UI](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/UI)
