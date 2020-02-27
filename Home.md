@@ -18,7 +18,6 @@ Enric Morales
 
 # Index
 
-Home
 1. [Art](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/Art)
 2. [Design](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/Design)
 3. [General analysis](https://github.com/IsmaUPC/Proyecto_1_HIMA/wiki/General-analysis)
