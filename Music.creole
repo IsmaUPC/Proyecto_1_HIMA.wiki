@@ -27,7 +27,11 @@
 |Stage 9|[[The Canyon|https://drive.google.com/open?id=1OEDPAilqrspNGs9nfKCchTbr6yTEZymW]]|{{https://drive.google.com/open?id=1NLHrXCx78ergTXMh5KvzbQRvsbOE4W1E|The Canyon}}|
 |Stage 10|[[Ground Carrier|https://drive.google.com/open?id=1X-zNpta4aqvPYzosD814W7cntomPMvyQ]]|{{https://drive.google.com/open?id=1Ld-hW1mSAllwMYru3XhvZs8w0_Hl3Skr|Ground Carrier 2}}|
 |Stage 11|[[Project 4|https://drive.google.com/open?id=1M2bngVrqYyJL5HiyLGJFNzjsdiRGuxcE]]|{{https://drive.google.com/open?id=12p1f12POMpsCP0fS1WY3EZT-Q3r__qU9|Project 4}}|
-|Boss Stage 1|||
+|Boss Stage 1|[[The Boss 1|https://drive.google.com/open?id=1sHsGGQ1m0gY6aDpyzvGHKyBXmtbULF7H]]|{{https://drive.google.com/open?id=1iiMD2r4ECxcpn638nxy3Ds4SLHb3lz1r|The Boss 1_1}}|
+|Boss Stage 2|[[The Boss 1|https://drive.google.com/open?id=1sHsGGQ1m0gY6aDpyzvGHKyBXmtbULF7H]]|{{https://drive.google.com/open?id=1CzVxDFudcgMVJo44OA_IknjTSy3avvaq|The Boss 1_2}}|
+|Boss Satage 3|[[The Boss 2|https://drive.google.com/open?id=1ZbU9MedRJqCDg4APlmgbQqZp0yhViAA3]]|{{https://drive.google.com/open?id=1MLMGtk21nL_yioVqD39rPSnH8CEwkZbl|The Boss 2_1}}|
+|Boss Stage 4|||
+|Boss Stage 5|[[The Boss 1|https://drive.google.com/open?id=1sHsGGQ1m0gY6aDpyzvGHKyBXmtbULF7H]]|{{https://drive.google.com/open?id=1DmkR42xQMVl1grNfiV9DgeqgjS0z_pZO|The Boss 1_3}}|
 
 
 
