@@ -10,9 +10,8 @@
 **GAME MUSIC**
 
 |**Level**|**Music**|**Screenshoot**|
-| --- | --- |
-|Introduction CAPCOM|Nothing|![CAPCOM Presents](https://drive.google.com/open?id=1mwfICuCYJf-yMK9U9Rq1_nowdLz3J5q3)|
-|Introduction|[Opening](https://drive.google.com/open?id=1BU6UK-LfBkh0BqTBoInYnoLmwi0quHHu)|![Introduction](https://drive.google.com/open?id=13lVvWT3BSM4ywDv1ZX361gGkinfPvVnv)|
+|Introduction CAPCOM|Nothing||
+|Introduction|[[https://drive.google.com/open?id=1BU6UK-LfBkh0BqTBoInYnoLmwi0quHHu|Opening]]|![Introduction](https://drive.google.com/open?id=13lVvWT3BSM4ywDv1ZX361gGkinfPvVnv)|
 |Title|[Opening](https://drive.google.com/open?id=1BU6UK-LfBkh0BqTBoInYnoLmwi0quHHu)|![Menu](https://drive.google.com/open?id=1FTpqWorlUpZd4PSqLttE4y_ClTc616n-)|
 |Select Player|[Briefing](https://drive.google.com/open?id=1Jzek5JTdvkTaDwb67Gl92Hcxue9jeNjx)|![](https://drive.google.com/open?id=1l4tWKdgRpxXKL9dudPyCnFnkTeIWP-9C)|
 
