@@ -11,22 +11,22 @@
 
 |**Level**|**Music**|**Screenshoot**|
 |Introduction CAPCOM|Nothing|{{https://drive.google.com/open?id=1mwfICuCYJf-yMK9U9Rq1_nowdLz3J5q3|CAPCOM Presents}}|
-|Introduction|[[https://drive.google.com/open?id=1BU6UK-LfBkh0BqTBoInYnoLmwi0quHHu|Opening]]|{{https://drive.google.com/open?id=13lVvWT3BSM4ywDv1ZX361gGkinfPvVnv|Kinematics}}|
-|Title|[[https://drive.google.com/open?id=1BU6UK-LfBkh0BqTBoInYnoLmwi0quHHu|Opening]]|{{https://drive.google.com/open?id=1FTpqWorlUpZd4PSqLttE4y_ClTc616n-|Menu}}|
-|Select Player|[[https://drive.google.com/open?id=1Jzek5JTdvkTaDwb67Gl92Hcxue9jeNjx|Briefing]]|{{https://drive.google.com/open?id=1l4tWKdgRpxXKL9dudPyCnFnkTeIWP-9C|Select Player}}|
-|Choose Area|[[https://drive.google.com/open?id=1Jzek5JTdvkTaDwb67Gl92Hcxue9jeNjx|Briefing]]|{{https://drive.google.com/open?id=1yF_5xNcuPehqVOtm7u91jfqFAjIcvlBI|Choose Area}}|
-|Store|[[https://drive.google.com/open?id=1NYHNXbFPInuwc4ZoM14mWxdtGixb4uH7|Store]]|{{https://drive.google.com/open?id=1BZu3N6Q4v0AnUSUPdmNpTjiu5FVnuZij|Store}}|
-|Stage 1|[[https://drive.google.com/open?id=1g5axbs3FHmOT8lrPlnbuZSJ81D2gfl8-|Front Line Base]]|{{https://drive.google.com/open?id=1bdyxBgzGXnZ_Kk1IJ7ma0janL1-4FQ_o|Front Line Base}}|
-|Stage 2|[[https://drive.google.com/open?id=1k77WEwZ9iMUkGMKxUm3_dW0wuwKXV9J-|Enemy Airforce]]|{{https://drive.google.com/open?id=1Hgi8kA1QsZ7vurhD6HZuxa5-QJEhmkbL|Enemy Airforce 1}}|
-|Stage 3|[[https://drive.google.com/open?id=1k77WEwZ9iMUkGMKxUm3_dW0wuwKXV9J-|Enemy Airforce]]|{{https://drive.google.com/open?id=16gqcYN25gpliXQv04DccPW4hP2eoVrja|Enemy Airforce 2}}|
-|Stage 4|[[https://drive.google.com/open?id=1mMTlluIgPLKu7zvoh7OC0eX73_RVtkvn|Forest Fortress]]|{{https://drive.google.com/open?id=10Exzqp1bmNjr_tp5nW3PLNdTd5HQ96gY|Forest Fortress 1}}|
+|Introduction|[[Opening|https://drive.google.com/open?id=1BU6UK-LfBkh0BqTBoInYnoLmwi0quHHu]]|{{https://drive.google.com/open?id=13lVvWT3BSM4ywDv1ZX361gGkinfPvVnv|Kinematics}}|
+|Title|[[Opening|https://drive.google.com/open?id=1BU6UK-LfBkh0BqTBoInYnoLmwi0quHHu]]|{{https://drive.google.com/open?id=1FTpqWorlUpZd4PSqLttE4y_ClTc616n-|Menu}}|
+|Select Player|[[Briefing|https://drive.google.com/open?id=1Jzek5JTdvkTaDwb67Gl92Hcxue9jeNjx]]|{{https://drive.google.com/open?id=1l4tWKdgRpxXKL9dudPyCnFnkTeIWP-9C|Select Player}}|
+|Choose Area|[[Briefing|https://drive.google.com/open?id=1Jzek5JTdvkTaDwb67Gl92Hcxue9jeNjx]]|{{https://drive.google.com/open?id=1yF_5xNcuPehqVOtm7u91jfqFAjIcvlBI|Choose Area}}|
+|Store|[[Store|https://drive.google.com/open?id=1NYHNXbFPInuwc4ZoM14mWxdtGixb4uH7]]|{{https://drive.google.com/open?id=1BZu3N6Q4v0AnUSUPdmNpTjiu5FVnuZij|Store}}|
+|Stage 1|[[Front Line Base|https://drive.google.com/open?id=1g5axbs3FHmOT8lrPlnbuZSJ81D2gfl8-]]|{{https://drive.google.com/open?id=1bdyxBgzGXnZ_Kk1IJ7ma0janL1-4FQ_o|Front Line Base}}|
+|Stage 2|[[Enemy Airforce|https://drive.google.com/open?id=1k77WEwZ9iMUkGMKxUm3_dW0wuwKXV9J-]]|{{https://drive.google.com/open?id=1Hgi8kA1QsZ7vurhD6HZuxa5-QJEhmkbL|Enemy Airforce 1}}|
+|Stage 3|[[Enemy Airforce|https://drive.google.com/open?id=1k77WEwZ9iMUkGMKxUm3_dW0wuwKXV9J-]]|{{https://drive.google.com/open?id=16gqcYN25gpliXQv04DccPW4hP2eoVrja|Enemy Airforce 2}}|
+|Stage 4|[[Forest Fortress|https://drive.google.com/open?id=1mMTlluIgPLKu7zvoh7OC0eX73_RVtkvn]]|{{https://drive.google.com/open?id=10Exzqp1bmNjr_tp5nW3PLNdTd5HQ96gY|Forest Fortress 1}}|
 |Stage 5|[[The Minks|https://drive.google.com/open?id=1ZlAcJwOjp0vD987k4ARBOWkYOTuOwAYS]]|{{https://drive.google.com/open?id=101jZ5uIzTNGnJ3w7HONE0KSsvl-805Bc|The Minks}}|
-|Satage 6|[[https://drive.google.com/open?id=1pCEjdsun5-EPnqkQOTPAO14tLLbQtTSd|Quartermasters Corps]]|{{https://drive.google.com/open?id=1KTgEQmdX41PAko2GPk2hfYHL49x5_0dg|Quartermasters Corps}}|
-|Stage 7|[[https://drive.google.com/open?id=1-A9rGbvHgwqDy9yR1VTPVbPU7SmLCAQ6|The Seavet]]|{{https://drive.google.com/open?id=1WrovhvW0mpqqak25oU8Y2919EjTqAOTX|The Seavet}}|
-|Stage 8|[[https://drive.google.com/open?id=1X-zNpta4aqvPYzosD814W7cntomPMvyQ|Ground Carrier]]|{{https://drive.google.com/open?id=1ewdr2GWO3dZLFKCCYYGTcZadM-qen38r|Ground Carrier}}|
-|Stage 9|[[https://drive.google.com/open?id=1OEDPAilqrspNGs9nfKCchTbr6yTEZymW|The Canyon]]|{{https://drive.google.com/open?id=1NLHrXCx78ergTXMh5KvzbQRvsbOE4W1E|The Canyon}}|
-|Stage 10|[[https://drive.google.com/open?id=1X-zNpta4aqvPYzosD814W7cntomPMvyQ|Ground Carrier]]|{{https://drive.google.com/open?id=1Ld-hW1mSAllwMYru3XhvZs8w0_Hl3Skr|Ground Carrier 2}}|
-|Stage 11|[[https://drive.google.com/open?id=1M2bngVrqYyJL5HiyLGJFNzjsdiRGuxcE|Project 4]]|{{https://drive.google.com/open?id=12p1f12POMpsCP0fS1WY3EZT-Q3r__qU9|Project 4}}|
+|Satage 6|[[Quartermasters Corps|https://drive.google.com/open?id=1pCEjdsun5-EPnqkQOTPAO14tLLbQtTSd]]|{{https://drive.google.com/open?id=1KTgEQmdX41PAko2GPk2hfYHL49x5_0dg|Quartermasters Corps}}|
+|Stage 7|[[The Seavet|https://drive.google.com/open?id=1-A9rGbvHgwqDy9yR1VTPVbPU7SmLCAQ6]]|{{https://drive.google.com/open?id=1WrovhvW0mpqqak25oU8Y2919EjTqAOTX|The Seavet}}|
+|Stage 8|[[Ground Carrier|https://drive.google.com/open?id=1X-zNpta4aqvPYzosD814W7cntomPMvyQ]]|{{https://drive.google.com/open?id=1ewdr2GWO3dZLFKCCYYGTcZadM-qen38r|Ground Carrier}}|
+|Stage 9|[[The Canyon|https://drive.google.com/open?id=1OEDPAilqrspNGs9nfKCchTbr6yTEZymW]]|{{https://drive.google.com/open?id=1NLHrXCx78ergTXMh5KvzbQRvsbOE4W1E|The Canyon}}|
+|Stage 10|[[Ground Carrier|https://drive.google.com/open?id=1X-zNpta4aqvPYzosD814W7cntomPMvyQ]]|{{https://drive.google.com/open?id=1Ld-hW1mSAllwMYru3XhvZs8w0_Hl3Skr|Ground Carrier 2}}|
+|Stage 11|[[Project 4|https://drive.google.com/open?id=1M2bngVrqYyJL5HiyLGJFNzjsdiRGuxcE]]|{{https://drive.google.com/open?id=12p1f12POMpsCP0fS1WY3EZT-Q3r__qU9|Project 4}}|
 |Boss Stage 1|||
 
 
