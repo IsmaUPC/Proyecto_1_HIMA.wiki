@@ -59,7 +59,7 @@ Now, the game congratulates you for claer the stage.
 
 **Back to the Main Menu**
 
-But if you die three times the game warn you, and your accountant decreases. You have three attempts, each has three lives, thus, the player has 9 lives.
+But when you lose all lives the game warn you, and the accountant decreases, if this accountant is equal to zero means GAME OVER.
 
 ![](https://i.ibb.co/Zz63t4x/17-Game-Over.jpg)
 
@@ -82,7 +82,15 @@ And finally the credits and gratitudes.
 
 # **HUD Analysis**
 
+![](https://i.ibb.co/bvrh5bm/UI-HUD.png)
 
+1. SCORE: The total number of points
+2. Your Perfile: Depends on the character that you have chosen
+3. LEVEL: Indicate the level of your airplane
+4. MONEY: Total dollars
+5. 
+6. 
+7. LIVES: 
 
 
 - HUD Analysis: each area of the ingame UI explained.
