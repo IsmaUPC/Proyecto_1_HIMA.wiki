@@ -1,3 +1,61 @@
-- Workflow of menus: attract player, high scores, end game, etc.
+# **UI**
+
+**INDEX**
+* Workflow of menus
+  * Start and Main Menu
+  * In Game Screens
+  * Level Completed
+  * Back to the Main Menu
+  * Game Completed
+* HUD Analysis
+* Spritesheet
+
+# **Workflow of menus**
+**Start and Main Menu**
+
+The game begin with the presentation of corporation originator of the game, that is CAPCOM.
+
+![](https://i.ibb.co/rtvrTs2/Capcom-Presents.png)
+
+Straightaway appears a kinematic explain the game.
+
+![](https://i.ibb.co/QHyTYRF/01-Introduction-1.jpg)
+
+And when this kinematic finish appear the main menu.
+
+![](https://i.ibb.co/9hBm4Gn/Start-Menu.png)
+
+And now you can choose Start or Options, if you choose options you will see this:
+
+![](https://i.ibb.co/vYLZxdZ/Options.png)
+
+**In Game Screens**
+
+If you choose Start the game starts and you select what character do you want to be.
+
+![](https://i.ibb.co/MkjrRyw/02-Briefing-1-Choose-Player.jpg)
+
+After, a man explain you the situation of the war and you see the map.
+
+![](https://i.ibb.co/0QXSdwk/02-Briefing-2-Choose-Area.jpg)
+
+Then you prepare for battle, first you choose your airplane.
+
+![](https://i.ibb.co/n3YsgD4/03-Store.jpg)
+
+And next the weapons.
+
+![](https://i.ibb.co/KXRMXQ3/03-Store-2.png)
+
+**Level Completed**
+
+Immediately begin the battle and when you complete the stage you receive money for kill the enemies and armament what's left over.
+
+![](https://i.ibb.co/7gXZJhm/Level-Finish.png)
+
+
+
+
+
 - HUD Analysis: each area of the ingame UI explained.
 - Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
