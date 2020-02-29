@@ -105,4 +105,6 @@ And finally the credits and gratitudes.
 
 
 
+
+
 - Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
