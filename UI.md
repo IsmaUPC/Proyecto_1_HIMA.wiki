@@ -85,13 +85,15 @@ And finally the credits and gratitudes.
 ![](https://i.ibb.co/bvrh5bm/UI-HUD.png)
 
 1. SCORE: The total number of points
-2. Your Perfile: Depends on the character that you have chosen
+2. YOUR PERFILE: Depends on the character that you have chosen
 3. LEVEL: Indicate the level of your airplane
 4. MONEY: Total dollars
-5. 
-6. 
-7. LIVES: 
+5. POW: Experience needed to level up
+6. TOTAL: Accumulated experience
+7. LIVES: Number of remaining lives
+8. HEALTH BAR: Indicate the health what's left, two hits in a row means -1 live
+9. WEAPON: Indicate what weapon you have equipped at that moment
+10. AMMUNITION: Number of bullets
 
 
-- HUD Analysis: each area of the ingame UI explained.
 - Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
