@@ -8,6 +8,7 @@
   * Back to the Main Menu
   * Game Completed
 * HUD Analysis
+* UI MAP
 * Spritesheet
 
 # **Workflow of menus**
@@ -94,6 +95,14 @@ And finally the credits and gratitudes.
 8. HEALTH BAR: Indicate the health what's left, two hits in a row means -1 live
 9. WEAPON: Indicate what weapon you have equipped at that moment
 10. AMMUNITION: Number of bullets
+
+# **UI MAP**
+
+![](https://i.ibb.co/ky54xjB/UI-MAPRecurso-1.png)
+
+# **Spritesheet**
+
+
 
 
 - Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
