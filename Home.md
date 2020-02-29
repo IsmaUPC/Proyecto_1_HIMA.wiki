@@ -3,8 +3,8 @@
 ## U.N. Squadron
 ![](https://lh3.googleusercontent.com/proxy/2Cpvg54VV_5OshHHPvBkAj4gw0TWu6dyCQuPiZOOCDAsRF3HCqF_AHlRlTNKkN0gd9IszgRyqqL_y-Erq9aVoPrgZE-0A5NnvMKm0HiOOlQa)
 
-U.N. Squadron es un videojuego de disparos creado en 1989 para el arcade CP System de la compañía Capcom de tipo matamarcianos, es decir, el jugador controla una nave aérea y se enfrenta a numerosas hordas de enemigos. El videojuego trata de superar todas las fases hasta llegar a la base del enemigo para poder vencerlo y volver a casa. El juego fue desarrollado en Japón basado en el manga Area 88.
-
+We are recreating U.N Squadron which is a videogame released in 1989 for the CP Arcade System by Cpcom. It is a side-scroll shooter where the player controls a militar airplane and defeats a great amount of enemy hordes mainly based in tanks and other airplanes.
+The player has to defeat every stage till reaching the final fight which will let you return home happily if you defeat the final boss. This game was developed in Japan based in the anime series Area 88
 ![](https://i.ibb.co/pLThm3F/Start-Menu.png)
 
 
