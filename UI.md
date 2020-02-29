@@ -59,7 +59,27 @@ Now, the game congratulates you for claer the stage.
 
 **Back to the Main Menu**
 
-But if you die three times the game warn you 
+But if you die three times the game warn you, and your accountant decreases. You have three attempts, each has three lives, thus, the player has 9 lives.
+
+![](https://i.ibb.co/Zz63t4x/17-Game-Over.jpg)
+
+You can choose continue or back to the main menu, if you choose continue you go back to the map and you carry on the battle.
+
+**Game Completed**
+
+When the game has been completed start a kinematic.
+
+![](https://i.ibb.co/FsKM2LD/Kinematic-END.png)
+
+After begin a dialogue.
+
+![](https://i.ibb.co/vVzBFQx/20-Rejoining.jpg)
+
+And finally the credits and gratitudes.
+
+![](https://i.ibb.co/0tbj6pB/Credits.png)
+![](https://i.ibb.co/ZKhbSD0/19-The-End.jpg)
+
 
 
 
