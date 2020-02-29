@@ -46,12 +46,30 @@
 |Staff Roll|[[Staff Roll|https://drive.google.com/open?id=1nZ3GYlTMtKKK22ly7V6169udnw_66_G1]]|{{https://i.ibb.co/swjTV78/21-Staff-Roll.jpg|Staff Roll}}|
 |The End|[[The End|https://drive.google.com/open?id=1QN8ue0rbUaqo8rafS4U27kJk5oK3DMEv]]|{{https://i.ibb.co/cYzBHBj/19-The-End.jpg|The End}}|
 
+In the title, only sound the music if you don´t skip the kinematic. 
+
 **FX: List of effects**
 * Effects of interface:
-# [[Choose Option|https://drive.google.com/open?id=1VLQMqvzaIMasu9JnbHzQQHSV--nTiwTH]]
-# [[Select Airplane|https://drive.google.com/open?id=1KbmAuAaDzJaiHTNpJjmU1EYBNiPJwb9z]]
-# [[Insufficient money|https://drive.google.com/open?id=1kFHezUFLxMrXRM95Q9SnwKyMbhPCtcgo]]
-# 
+# [[Select Option|https://drive.google.com/open?id=1VLQMqvzaIMasu9JnbHzQQHSV--nTiwTH]]
+Suena cuando alternas entre las diferentes opciones del menú (Start or Optios), a la hora de seleccionar uno de los tres personaje, un avión o un arma.
+# [[Choose Airplane|https://drive.google.com/open?id=1KbmAuAaDzJaiHTNpJjmU1EYBNiPJwb9z]] Suena cuando escoges un avión y cuando confirmas o niegas esa opción.
+# [[Choose Weapon|https://drive.google.com/open?id=1hSwPt2LfCwSfoFm21NP1slYIbncgz5JF]] Suena cuando escoges un arma.
+# [[Insufficient Money|https://drive.google.com/open?id=1kFHezUFLxMrXRM95Q9SnwKyMbhPCtcgo]] Suena cuando intentas comprar algo pero no tienes dinero suficiente.
+# [[Screen Swipe|https://drive.google.com/open?id=1oyCRfc3_K_Ro9SwkbT6_itLOjUE3cGHt]] Suena durante la traslación de la pantalla de la compra de aviones a la compra de armas. 
+# [[Base in Danger|https://drive.google.com/open?id=1oMvQOFbYi7rUyh2-1Unld4Agoyesdff7]] Suena cuando el enemigo está muy cerca de tu base y la pantalla parpadea en rojo.
+# [[Money Up|https://drive.google.com/open?id=1Kt373wv_sf6B75Wzo_TP9xgXsRjXOZs4]] Suena cuando completas un nivel y cobras el dinero ganado durante la batalla.
+# [[Start|https://drive.google.com/open?id=16nmU63uIwlzh8CQFHY4OCWsMRikm_xZH]] Suena cada vez que escoges una opción.
+# [[Pause|https://drive.google.com/open?id=1wJ4_VRAyh3BTX_qvDvt5N_BQC-GsT0qv]] Suena cuando pones el juego en pausa.
+* Effects of us airplane:
+# [[Shoot|https://drive.google.com/open?id=1SEeoq-uQzBQQDLjyKlwk-3m-iixRqgiO]] Suena cada vez que disparamos.
+# [[Life in Danger|https://drive.google.com/open?id=1GZKeDZ-2Y1q29dQxt_rynA23sOhIYLY_]] Suena inmediatamente después de cada impacto avisándonos que estamos en peligro de muerte.
+# [[Die|https://drive.google.com/open?id=1oojvtrGu13dCgs2yjLUSCO0dfl0FHUcT]] Suena cada vez que nuestra nave es destruida.
+# [[Turn Around|https://drive.google.com/open?id=1gBKkx_27HN8V5ea7WGmZgsFof_dUa7-Y]] Suena cada vez que nuestro avión efectua un cambio de sentido.
+* Effects explosions:
+# [[Collision|https://drive.google.com/open?id=1727ordbS4u0gTTEmcjWgHOtfBu8a3EDW]] Suena cada vez que somos alcanzados.
+# [[Explosion Enemies|https://drive.google.com/open?id=1oP2WkE4k_HMsUVzgNygQHCh01Va2NdJ5]] Suena cuando un enemigo es derribado.
+# [[Explosion Bombs|https://drive.google.com/open?id=1N9jRFGga74R6p152V3LV6N_FKRacgQZo]] Suena cuando explotan bombas.
+
 
 
 
