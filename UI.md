@@ -53,7 +53,13 @@ Immediately begin the battle and when you complete the stage you receive money f
 
 ![](https://i.ibb.co/7gXZJhm/Level-Finish.png)
 
+Now, the game congratulates you for claer the stage.
 
+![](https://i.ibb.co/DVwpKwp/16-Stage-Clear.jpg)
+
+**Back to the Main Menu**
+
+But if you die three times the game warn you 
 
 
 
