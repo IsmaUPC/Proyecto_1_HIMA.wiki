@@ -13,24 +13,25 @@ CPU:
 * Bus A 24-bit bus: General access
 * Bus B 8-bit bus: Access support chip registers like audio or video
 
-Ram:128 KB
+RAM Memory:
+* 128 KB
 
 Sound:
-Sony SPC700 8bit:
-Audio RAM 64 KB
+* Sony SPC700 8bit:
+* Audio RAM 64 KB
 
-S-DSP 16bit:
-8 audio channels
-Sound format: ADPCM
-Audio Quality 32kHz 16 bit
+* S-DSP 16bit:
+* 8 audio channels
+* Sound format: ADPCM
+* Audio Quality 32kHz 16 bit
 
 Video Card:
-S-PPU1 and S-PPU2, 16 bit video processing units:
-32728 color palette
-On-screen colors: 256 RGB range, depending on the video mode selected
-128 max sprites on screen
-Resolution: From 256x224 to 512x448
-Video RAM: 64Kb
+* S-PPU1 and S-PPU2, 16 bit video processing units:
+* 32728 color palette
+* On-screen colors: 256 RGB range, depending on the video mode selected
+* 128 max sprites on screen
+* Resolution: From 256x224 to 512x448
+* Video RAM: 64Kb
 
 
 ### - History of the game: Original creators, date of release, hardware, history of versions, etc.
