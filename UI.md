@@ -102,9 +102,11 @@ And finally the credits and gratitudes.
 
 # **Spritesheet**
 
-
-
-
-
-
-- Spritesheet of all the UI elements: typos, buttons, bars, icons, etc.
+1. SCORE: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/SCORE.png)
+2. YOUR PERFILE: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Shin%20Kazama.png)![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Mickey%20Simon.png)![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Greg%20Gates.png)
+3. LEVEL: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/LEVEL.png)
+4. MONEY: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/MONEY.png)
+5 y 6. POW & TOTAL: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/POW%20%26%20TOTAL.png)
+7. LIVES: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/LIVE.png)
+8. HEALTH BAR: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/HEALTH%20BAR.png)
+9. WEAPON:  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Bomb.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Bullpup.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Ceiling.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Cluster.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Falcon.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Falcon.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Gunpod.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Mega%20Crush.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Napalm.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Phoenix.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/S.Shell.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/T.Laser.png)
