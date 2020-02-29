@@ -8,7 +8,7 @@ U.N. Squadron
 
 ## The team
 
-FOTO
+PHOTO
 ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/IMG_20200228_120143_1.jpg)
 
 Alejandro Moreno
