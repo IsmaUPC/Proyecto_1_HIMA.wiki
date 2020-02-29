@@ -46,6 +46,7 @@
 In the title, only sound the music if you don´t skip the kinematic. 
 
 **FX: List of effects**
+
 * Effects of interface:
 # [[Select Option|https://drive.google.com/open?id=1VLQMqvzaIMasu9JnbHzQQHSV--nTiwTH]]
 Suena cuando alternas entre las diferentes opciones del menú (Start or Optios), a la hora de seleccionar uno de los tres personaje, un avión o un arma.
@@ -67,8 +68,7 @@ Suena cuando alternas entre las diferentes opciones del menú (Start or Optios),
 # [[Explosion Enemies|https://drive.google.com/open?id=1oP2WkE4k_HMsUVzgNygQHCh01Va2NdJ5]] Suena cuando un enemigo es derribado.
 # [[Explosion Bombs|https://drive.google.com/open?id=1N9jRFGga74R6p152V3LV6N_FKRacgQZo]] Suena cuando explotan bombas.
 
+**Download links**
 
-
-
-
-- Individual links to all the files in wav and ogg format
+* [[Binder.WAV|https://drive.google.com/open?id=16icdI_DUeV1bVPV9zcYJGsdSPacZaeQ6]]
+* [[Binder.OGG|https://drive.google.com/open?id=1WKcqYJtkHyf7lFaSseSxmWk_E37a2DKD]]
