@@ -33,4 +33,4 @@ Enric Morales
 
 ## PHOTO
 
-![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/IMG_20200228_120143_1.jpg)
+![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/IMG_20200228_120143_1.jpg)
