@@ -7,11 +7,11 @@ Is a 1989 side-scrolling shooter video game developed and published by Konami, o
 ### - Technical profile: hardware used (gpu, memory), original resolution, fps, etc.
 SNES Specs:
 CPU: 
-Ricoh 5A22 16-bit
-3.58 MHz Clock Speed
-Two address buses: 
-Bus A 24-bit bus: General access
-Bus B 8-bit bus: Access support chip registers like audio or video
+* Ricoh 5A22 16-bit
+* 3.58 MHz Clock Speed
+* Two address buses: 
+* Bus A 24-bit bus: General access
+* Bus B 8-bit bus: Access support chip registers like audio or video
 
 Ram:128 KB
 
