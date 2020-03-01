@@ -1,9 +1,15 @@
 ### - Genre, similar games, market positioning.
 
+Genre:
+* Scrolling shooter and Shoot 'em up.
+
 Similar games:
 * Gradius III <br>
-Is a 1989 side-scrolling shooter video game developed and published by Konami, originally released for the arcades in Japan and other parts of Asia on December 11, 1989. It is the third game in the Gradius series. 
+It is the third game in the Gradius saga, a direct sequel to Gradius II. The player takes command of the Vic Viper ship again to defeat the troops of the Bacterion Empire. It was developed and published by Konami, originally released for the arcades in Japan and other parts of Asia on December 11, 1989. 
 
+Market positioning:
+* This game was released in 1989 in its Arcade version (recreational machine) and later distributed in its console version specifically for SNES.
+UN SQUADRON arrives in Spain distributed by Erbe Software S.A. who clearly bet on the commercialization of a product that began to innovate in the field of aircraft at the time and that many saw in it, the winning horse.
 
 ### - Technical profile: hardware used (gpu, memory), original resolution, fps, etc.
 SNES Specs:
