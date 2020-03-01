@@ -19,13 +19,13 @@ The cover art for the japanese version was different to the rest versions delive
 should include all animations and be ordered correctly (no memory dumps).
 
 **Level art** 
-- Analysis of each level art and it’s tileset ready to be used as a png.
 
+Uno de los detalles que tiene el juego es su variado uso de los backgrounds en los diferentes niveles, aunque se repitan algunos de ellos hay una gran variadad de sitios diferentes que se visitan durante la historia, ademas, se ha hecho un excelente trabajo a la hora de dar una gran sensacion de movimiento y velocidad gracias a las multiples capas de paralaje que poseen.
 
 |**Level**|**Analysis**|**Screenshoot**|
-|Stage 1|Analysis|{{https://i.ibb.co/VpxrQkB/04-Front-Line-Base.jpg|Front Line Base}}|
-|Stage 2|Analysis|{{https://i.ibb.co/f2m4xJc/05-Enemy-Airforce-1.jpg|Enemy Airforce 1}}|
-|Stage 3|Analysis|{{https://i.ibb.co/FkpMQhB/05-Enemy-Airforce-2.jpg|Enemy Airforce 2}}|
+|Stage 1|Our first mission will take us to an industrial zone controlled by the enemy, we will find ground-to-air defenses, tanks and elicopters positioned across a long track, when we leave behind enemy buildings and defense structures, we will fight against a huge anti-aircraft tank|{{https://i.ibb.co/VpxrQkB/04-Front-Line-Base.jpg|Front Line Base}}|
+|Stage 2|This level will lead us to fight other fighters at a high altitude during a storm, here there is a great use of parallax using 4 groups of layers, one above and below that will be the closest, two other layers closer to the center and darker and a central one, faster and darker than the others. All this accompanied by occasional rays that will illuminate the clouds, giving the sensation of traveling through a true storm.|{{https://i.ibb.co/f2m4xJc/05-Enemy-Airforce-1.jpg|Enemy Airforce 1}}|
+|Stage 3|In this case we will fight in the clouds but there are not several layers, we have the same image that is repeated, but we have an effect on this level that is not repeated in others. Here when we ascend or ascend there is a vertical parallax, which gives us a greater sense of speed.|{{https://i.ibb.co/FkpMQhB/05-Enemy-Airforce-2.jpg|Enemy Airforce 2}}|
 |Stage 4|Analysis|{{https://i.ibb.co/qy1hCYZ/06-Forest-Fortress-1.jpg|Forest Fortress 1}}|
 |Stage 5|Analysis|{{https://i.ibb.co/zQvRr1w/11-The-Minks.jpg|The Minks}}|
 |Stage 6|Analysis|{{https://i.ibb.co/qxvGdcx/10-Quartermaster-Corps.jpg|Quartermasters Corps}}|
