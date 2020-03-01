@@ -36,7 +36,7 @@ Before every mission you have to prepare yourself or the enemy will destroy you 
 
 * A-10 Thunderbolt II: Besides the Tomcat, the A-10 is made to bomb the ground with its secondary cannon 45º aimed to the ground, tanks will fear what comes from the sky. Max Level: 3
 
-* YF-23 Stealth Ray: The YF-23 allows the player to equip a great amount of special weapons. Surprise factor guaranty of 100%. Max Level: 6
+* YF-23 Stealth Ray: The YF-23 allows the player to equip a great amount of special weapons. Surprise factor 100% granted. Max Level: 6
 
 * F-200 Efreet: A beautiful jewel, seems so fragile to be real, but be careful, the most expensive airship in the game has the most powerful main shot and has the possibility to carry all special weapons. Max Level: 7
 
