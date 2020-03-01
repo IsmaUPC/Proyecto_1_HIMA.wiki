@@ -15,7 +15,8 @@ The cover art for the japanese version was different to the rest versions delive
 
 
 **Sprites**
-All sprites are organized [here](https://github.com/IsmaUPC/Proyecto_1_HIMA/tree/master/assets/wiki/Imagenes)
+
+All sprites are organized [[here|https://github.com/IsmaUPC/Proyecto_1_HIMA/tree/master/assets/wiki/Imagenes]]
 
 **Level art** 
 
