@@ -11,16 +11,16 @@ The player has to defeat every stage till reaching the final fight which will le
 
 ## The team
 
-Alejandro Moreno
+Alejandro Moreno-Music &UI
 * JandroK<br/>
 
-Ismael Tejada 
+Ismael Tejada-Design
 * IsmaUPC<br/>
 
-Mario Hernandez 
+Mario Hernandez-Art
 * MHF13<br/>
 
-Enric Morales 
+Enric Morales-General Analysis
 * enricmc19<br/>
 
 ## Index
