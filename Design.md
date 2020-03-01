@@ -2,7 +2,7 @@
 
 The game puts us in the fictional Kingdom of Aslan, whose territory was razed and taken by the troops of the criminal organization Project 4 a year ago. Only a small area of the desert has been safe from its expansionist desire: Area 88, where the most prestigious pilot body area base has ever existed: the U.N. Squadron
 
-For us, the time has come to attack the bases of Project 4 and free Aslan from his tyrannical oppression.
+For us, the time has come to attack the bases of Project 4 and free Aslan from his tyrannical oppression. To fight against the invading forces, the United Nations Squadron has 3 affected pilots in the only headquarters not taken by Projet 4. the protagonists of this story are Shin Kazama, Mickey Scymon and Greg Gates.
 
 
 # Analysis of each level 
