@@ -11,7 +11,7 @@ difficulty, items / power-ups / enemies / bosses. Collision layout.
 
 After the introduction we are set on the war map, where we find different missions and stages divided in 3 different categories:
 
-* Main Stages: We go across a battlefield avoiding and destroying different types of enemy troops till you find the boss of the zone, like the Run &Gun levels from Cuphead in a nowadays comparison. This zones are seen in the map as three red triangles in formation.
+* Main Stages: We go across a battlefield avoiding and destroying different types of enemy troops till you find the boss of the zone, like the Run & Gun levels from Cuphead in a nowadays comparison. This zones are seen in the map as three red triangles in formation.
 
 * Base assault Missions: Air troops are sent by the enemy forces to our base, the Area 88. This events are available while they are in the “dominated” area on the map, and are secondary, till this enemy forces arrive to the base and we are obligated to defend our base. We see them on the map under a purple plane signal.
 
@@ -34,7 +34,7 @@ Before every mission you have to prepare yourself or the enemy will destroy you 
 
 * F-14D Tomcat: Specially designed to destroy aerial fast airships, great to pilot but null over ground enemy forces. Max Level: 5
 
-* A-10 Thunderbolt II: Besides the Tomcat, the A-10 is made to bomb the ground with wis secondary cannon 45º aimed to the ground, tanks will fear what comes from the sky. Max Level: 3
+* A-10 Thunderbolt II: Besides the Tomcat, the A-10 is made to bomb the ground with its secondary cannon 45º aimed to the ground, tanks will fear what comes from the sky. Max Level: 3
 
 * YF-23 Stealth Ray: The YF-23 allows the player to equip a great amount of special weapons. Surprise factor guaranty of 100%. Max Level: 6
 
