@@ -9,6 +9,61 @@ For us, the time has come to attack the bases of Project 4 and free Aslan from h
 
 difficulty, items / power-ups / enemies / bosses. Collision layout.
 
+After the introduction we are set on the war map, where we find different missions and stages divided in 3 different categories:
+
+Main Stages: We go across a battlefield avoiding and destroying different types of enemy troops till you find the boss of the zone, like the Run &Gun levels from Cuphead in a nowadays comparison. This zones are seen in the map as three red triangles in formation.
+
+Base assault Missions: Air troops are sent by the enemy forces to our base, the Area 88. This events are available while they are in the “dominated” area on the map, and are secondary, till this enemy forces arrive to the base and we are obligated to defend our base. We see them on the map under a purple plane signal.
+
+Truck Missions: Additional infinite rallies, available every time we want. This missions are a good way to raise money to improve our ship and special ammo.
+
+The Map:
+The war map is our main interactive menu as homebase to decide our next objective. We can see two main areas, the shiny and colored part is the part we can access and the dark and shadowed part is part of the enemy domains, and so unavailable till we progress with the main stages.
+
+
+Inside every level the player has his own life bar represented as a subdivision of energy shields, the main gun with infinite ammo and the special weapons we equip to our airship.
+
+The shop:
+Before every mission you have to prepare yourself or the enemy will destroy you in a short time period of seconds. In the shop you’ll have to choose the airship you consider the best for the mission and equip the additional weapons you can afford with the money you earn.
+
+Ships:
+
+*F-8E Crusader: The standard noob plane, with an average fire power and capacity for three special weapons is the best option to start if this is your first time with the game. Max Level: 5
+
+*F-20 Tigershark: Probably your first inversion in-game, low price and great shooting speed ready to defeat every aerial troop you find. Max Level: 5
+
+*F-14D Tomcat: Specially designed to destroy aerial fast airships, great to pilot but null over ground enemy forces. Max Level: 5
+
+*A-10 Thunderbolt II: Besides the Tomcat, the A-10 is made to bomb the ground with wis secondary cannon 45º aimed to the ground, tanks will fear what comes from the sky. Max Level: 3
+
+*YF-23 Stealth Ray: The YF-23 allows the player to equip a great amount of special weapons. Surprise factor guaranty of 100%. Max Level: 6
+
+*F-200 Efreet: A beautiful jewel, seems so fragile to be real, but be careful, the most expensive airship in the game has the most powerful main shot and has the possibility to carry all special weapons. Max Level: 7
+
+Secondary Weapons:
+*Bullpup: Missile cone dispersion for a wider range of damage
+
+*Phoenix: Guided missiles that follow the first enemy they encounter
+
+*Falcon: Ground level missile, when it it reaches a ground height it goes through till find an enemy
+
+*Super Shell: Big scale frontal charged shot, helicopters will fear it
+
+*Bomb: Great range bombs deployed vertically, danger comes from the sky
+
+*Gun Pod: Gatling style weapon shooting on ascending 45º degrees line
+
+*Sailing Missile: Vertical missile targetting whatever is over our position, recomended to shoot near the ground for a better range.
+
+*Napalm: Explosive missile deploy that fires the ground all way through
+
+*Cluster Shot: The player gets shielded by explosive circles 
+
+*Thunder laser: Thunder frontal cone, thunders go through every enemy in its range
+
+*Mega Crash: A missile out of the players vision range that damages everything around.
+
+
 
 # Gameplay
 
