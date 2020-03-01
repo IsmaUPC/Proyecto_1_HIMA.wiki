@@ -104,3 +104,13 @@ objects etc.
 # Controls
 Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)
+
+Control is perfect, it responds with perfect accuracy and precision. The game lets us set-up the game buttons assignment for for main shot, secondary shot, and weapon changing. In this last aspect the game can cause some trouble due to the weapon amount we can carry, but you can pause the game and change weapon till you find the one you need, avoiding this type of failure but interrupting the game.
+
+The damage system is a bit strange. The lifebar depends on strategic values of the game and if we are imapcted or we crash we get into the red alarm state, but then it gets back to its normal state. If we got another impact during the alarm state we loose a life, and ther’s no checkpoint, so you have to go through the map and the shop to get ready again.
+
+Three action buttons: SNES Controls
+* (Y): Main shot, quality increases as we level up
+* (B): Secondary Weapon shot, shot from the selected secondary weapon
+* (X): Secondary Weapon selection button, that’s all about this button
+
