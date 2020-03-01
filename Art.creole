@@ -1,0 +1,36 @@
+**Mood analysis**
+
+The game is made with 16bit sprites, both in gameplay and cinematics. It’s style is based on the manga/anime series Area 88. Area 88 universe is set in a near future and uses known elements from the time it came out as the airship models and the realistic accurate aspect of the different enemies like tanks or submarines while others are more inspired on science-fiction or disproportional versions of real machines.
+
+**Covers**
+
+The cover art for the japanese version was different to the rest versions delivered to other countries (as usually), in this cover the ilustration follows the manga style fom Area 88. The others use a more formal and sober art style where we see a pilot inside his airship.
+
+{{https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Covers/Area88_Montage_LD.jpg}}
+
+{{https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Covers/236949-u-n-squadron-snes-front-cover.jpg}}
+
+{{https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Covers/snes_unsquadron_2_thumb.jpg}}
+
+
+
+**Sprites**
+- All sprite sheets as png with transparency: characters, items explosions, etc. This
+should include all animations and be ordered correctly (no memory dumps).
+
+**Level art** 
+- Analysis of each level art and it’s tileset ready to be used as a png.
+
+
+|**Level**|**Analysis**|**Screenshoot**|
+|Stage 1|Analysis|{{https://i.ibb.co/VpxrQkB/04-Front-Line-Base.jpg|Front Line Base}}|
+|Stage 2|Analysis|{{https://i.ibb.co/f2m4xJc/05-Enemy-Airforce-1.jpg|Enemy Airforce 1}}|
+|Stage 3|Analysis|{{https://i.ibb.co/FkpMQhB/05-Enemy-Airforce-2.jpg|Enemy Airforce 2}}|
+|Stage 4|Analysis|{{https://i.ibb.co/qy1hCYZ/06-Forest-Fortress-1.jpg|Forest Fortress 1}}|
+|Stage 5|Analysis|{{https://i.ibb.co/zQvRr1w/11-The-Minks.jpg|The Minks}}|
+|Stage 6|Analysis|{{https://i.ibb.co/qxvGdcx/10-Quartermaster-Corps.jpg|Quartermasters Corps}}|
+|Stage 7|Analysis|{{https://i.ibb.co/y0gwMTG/12-The-Seavet.jpg|The Seavet}}|
+|Stage 8|Analysis|{{https://i.ibb.co/0GnHMPb/08-Ground-Carrier.jpg|Ground Carrier}}|
+|Stage 9|Analysis|{{https://i.ibb.co/fdQr7R4/13-The-Canyon.jpg|The Canyon}}|
+|Stage 10|Analysis|{{https://i.ibb.co/5xSLQvt/08-Ground-Carrier-2.jpg|Ground Carrier 2}}|
+|Stage 11|Analysis|{{https://i.ibb.co/yB7CKnd/09-Project-4.jpg|Project 4}}|
