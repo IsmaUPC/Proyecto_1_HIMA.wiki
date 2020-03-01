@@ -34,3 +34,5 @@ Uno de los detalles que tiene el juego es su variado uso de los backgrounds en l
 |Stage 9|Analysis|{{https://i.ibb.co/fdQr7R4/13-The-Canyon.jpg|The Canyon}}|
 |Stage 10|Analysis|{{https://i.ibb.co/5xSLQvt/08-Ground-Carrier-2.jpg|Ground Carrier 2}}|
 |Stage 11|Analysis|{{https://i.ibb.co/yB7CKnd/09-Project-4.jpg|Project 4}}|
+
+The different layers of the Backgrounds are [[here|https://github.com/IsmaUPC/Proyecto_1_HIMA/tree/master/assets/wiki/Imagenes/Background]]
