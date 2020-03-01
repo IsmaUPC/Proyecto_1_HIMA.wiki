@@ -78,8 +78,7 @@ After begin a dialogue.
 
 And finally the credits and gratitudes.
 
-![](https://i.ibb.co/0tbj6pB/Credits.png)
-![](https://i.ibb.co/ZKhbSD0/19-The-End.jpg)
+![](https://i.ibb.co/0tbj6pB/Credits.png) ![](https://i.ibb.co/ZKhbSD0/19-The-End.jpg)
 
 # **HUD Analysis**
 
@@ -114,3 +113,7 @@ And finally the credits and gratitudes.
 8. HEALTH BAR: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/HEALTH%20BAR.png)
 
 9. WEAPON:  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Bomb.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Bullpup.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Ceiling.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Cluster.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Falcon.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Falcon.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Gunpod.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Mega%20Crush.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Napalm.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Phoenix.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/S.Shell.png)  ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/T.Laser.png)
+
+**ALL SPRITES:**
+
+![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Sprites%20UI%20PNG.png)
