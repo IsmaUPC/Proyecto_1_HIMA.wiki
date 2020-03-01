@@ -11,22 +11,22 @@ difficulty, items / power-ups / enemies / bosses. Collision layout.
 
 After the introduction we are set on the war map, where we find different missions and stages divided in 3 different categories:
 
-Main Stages: We go across a battlefield avoiding and destroying different types of enemy troops till you find the boss of the zone, like the Run &Gun levels from Cuphead in a nowadays comparison. This zones are seen in the map as three red triangles in formation.
+* Main Stages: We go across a battlefield avoiding and destroying different types of enemy troops till you find the boss of the zone, like the Run &Gun levels from Cuphead in a nowadays comparison. This zones are seen in the map as three red triangles in formation.
 
-Base assault Missions: Air troops are sent by the enemy forces to our base, the Area 88. This events are available while they are in the “dominated” area on the map, and are secondary, till this enemy forces arrive to the base and we are obligated to defend our base. We see them on the map under a purple plane signal.
+* Base assault Missions: Air troops are sent by the enemy forces to our base, the Area 88. This events are available while they are in the “dominated” area on the map, and are secondary, till this enemy forces arrive to the base and we are obligated to defend our base. We see them on the map under a purple plane signal.
 
-Truck Missions: Additional infinite rallies, available every time we want. This missions are a good way to raise money to improve our ship and special ammo.
+* Truck Missions: Additional infinite rallies, available every time we want. This missions are a good way to raise money to improve our ship and special ammo.
 
-The Map:
+**The Map:**
 The war map is our main interactive menu as homebase to decide our next objective. We can see two main areas, the shiny and colored part is the part we can access and the dark and shadowed part is part of the enemy domains, and so unavailable till we progress with the main stages.
 
 
 Inside every level the player has his own life bar represented as a subdivision of energy shields, the main gun with infinite ammo and the special weapons we equip to our airship.
 
-The shop:
+**The shop:**
 Before every mission you have to prepare yourself or the enemy will destroy you in a short time period of seconds. In the shop you’ll have to choose the airship you consider the best for the mission and equip the additional weapons you can afford with the money you earn.
 
-Ships:
+**Ships:**
 
 * F-8E Crusader: The standard noob plane, with an average fire power and capacity for three special weapons is the best option to start if this is your first time with the game. Max Level: 5
 
@@ -67,7 +67,7 @@ Secondary Weapons:
 
 # Gameplay
 
-**Difficult:**
+**Difficulty:**
 
 U.N. Squadron is a high level game due to the large amount of bullets that there are in screen. You must have a great reaction capacity if not you can die in a matter of seconds. The life system is the next:
 You begin with three attempts, when these reach to zero you lose a life, of which you only have three. It’s means that the beginning of the game is very difficult because you are noob and you have few attempts. But when you advance is more easy because you have more attempts. Fortunately the number of attempts prior to lose a life can be increased, how? If you kill the enemies you recive points and when you scopes a certain score you win one attempt. Thus, how many more enemies you kill more easy will be the game. But not only because the attempts that you have if not for the damage you cause, that is to say, when you level up you can shoot more bullets, this means that the enemies die more easily. This depend of the airplane you have chosen because there are airplanes that have a level max. In fact, the level max is the level seven. But how we can level up? Exist object which give us experience, every time is more difficult level up because you need more experience. This is the necessary experience for level up of each level:
