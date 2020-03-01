@@ -28,40 +28,40 @@ Before every mission you have to prepare yourself or the enemy will destroy you 
 
 Ships:
 
-*F-8E Crusader: The standard noob plane, with an average fire power and capacity for three special weapons is the best option to start if this is your first time with the game. Max Level: 5
+* F-8E Crusader: The standard noob plane, with an average fire power and capacity for three special weapons is the best option to start if this is your first time with the game. Max Level: 5
 
-*F-20 Tigershark: Probably your first inversion in-game, low price and great shooting speed ready to defeat every aerial troop you find. Max Level: 5
+* F-20 Tigershark: Probably your first inversion in-game, low price and great shooting speed ready to defeat every aerial troop you find. Max Level: 5
 
-*F-14D Tomcat: Specially designed to destroy aerial fast airships, great to pilot but null over ground enemy forces. Max Level: 5
+* F-14D Tomcat: Specially designed to destroy aerial fast airships, great to pilot but null over ground enemy forces. Max Level: 5
 
-*A-10 Thunderbolt II: Besides the Tomcat, the A-10 is made to bomb the ground with wis secondary cannon 45º aimed to the ground, tanks will fear what comes from the sky. Max Level: 3
+* A-10 Thunderbolt II: Besides the Tomcat, the A-10 is made to bomb the ground with wis secondary cannon 45º aimed to the ground, tanks will fear what comes from the sky. Max Level: 3
 
-*YF-23 Stealth Ray: The YF-23 allows the player to equip a great amount of special weapons. Surprise factor guaranty of 100%. Max Level: 6
+* YF-23 Stealth Ray: The YF-23 allows the player to equip a great amount of special weapons. Surprise factor guaranty of 100%. Max Level: 6
 
-*F-200 Efreet: A beautiful jewel, seems so fragile to be real, but be careful, the most expensive airship in the game has the most powerful main shot and has the possibility to carry all special weapons. Max Level: 7
+* F-200 Efreet: A beautiful jewel, seems so fragile to be real, but be careful, the most expensive airship in the game has the most powerful main shot and has the possibility to carry all special weapons. Max Level: 7
 
 Secondary Weapons:
-*Bullpup: Missile cone dispersion for a wider range of damage
+* Bullpup: Missile cone dispersion for a wider range of damage
 
-*Phoenix: Guided missiles that follow the first enemy they encounter
+* Phoenix: Guided missiles that follow the first enemy they encounter
 
-*Falcon: Ground level missile, when it it reaches a ground height it goes through till find an enemy
+* Falcon: Ground level missile, when it it reaches a ground height it goes through till find an enemy
 
-*Super Shell: Big scale frontal charged shot, helicopters will fear it
+* Super Shell: Big scale frontal charged shot, helicopters will fear it
 
-*Bomb: Great range bombs deployed vertically, danger comes from the sky
+* Bomb: Great range bombs deployed vertically, danger comes from the sky
 
-*Gun Pod: Gatling style weapon shooting on ascending 45º degrees line
+* Gun Pod: Gatling style weapon shooting on ascending 45º degrees line
 
-*Sailing Missile: Vertical missile targetting whatever is over our position, recomended to shoot near the ground for a better range.
+* Sailing Missile: Vertical missile targetting whatever is over our position, recomended to shoot near the ground for a better range.
 
-*Napalm: Explosive missile deploy that fires the ground all way through
+* Napalm: Explosive missile deploy that fires the ground all way through
 
-*Cluster Shot: The player gets shielded by explosive circles 
+* Cluster Shot: The player gets shielded by explosive circles 
 
-*Thunder laser: Thunder frontal cone, thunders go through every enemy in its range
+* Thunder laser: Thunder frontal cone, thunders go through every enemy in its range
 
-*Mega Crash: A missile out of the players vision range that damages everything around.
+* Mega Crash: A missile out of the players vision range that damages everything around.
 
 
 
