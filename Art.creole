@@ -15,8 +15,7 @@ The cover art for the japanese version was different to the rest versions delive
 
 
 **Sprites**
-- All sprite sheets as png with transparency: characters, items explosions, etc. This
-should include all animations and be ordered correctly (no memory dumps).
+All sprites are organized here
 
 **Level art** 
 
