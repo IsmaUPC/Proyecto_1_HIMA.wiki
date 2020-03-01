@@ -41,6 +41,7 @@ Before every mission you have to prepare yourself or the enemy will destroy you 
 * F-200 Efreet: A beautiful jewel, seems so fragile to be real, but be careful, the most expensive airship in the game has the most powerful main shot and has the possibility to carry all special weapons. Max Level: 7
 
 **Secondary Weapons:**
+
 * Bullpup: Missile cone dispersion for a wider range of damage
 
 * Phoenix: Guided missiles that follow the first enemy they encounter
@@ -63,14 +64,13 @@ Before every mission you have to prepare yourself or the enemy will destroy you 
 
 * Mega Crash: A missile out of the players vision range that damages everything around.
 
-
-
 # Gameplay
 
 **Difficulty:**
 
 U.N. Squadron is a high level game due to the large amount of bullets that there are in screen. You must have a great reaction capacity if not you can die in a matter of seconds. The life system is the next:
 You begin with three attempts, when these reach to zero you lose a life, of which you only have three. It’s means that the beginning of the game is very difficult because you are noob and you have few attempts. But when you advance is more easy because you have more attempts. Fortunately the number of attempts prior to lose a life can be increased, how? If you kill the enemies you recive points and when you scopes a certain score you win one attempt. Thus, how many more enemies you kill more easy will be the game. But not only because the attempts that you have if not for the damage you cause, that is to say, when you level up you can shoot more bullets, this means that the enemies die more easily. This depend of the airplane you have chosen because there are airplanes that have a level max. In fact, the level max is the level seven. But how we can level up? Exist object which give us experience, every time is more difficult level up because you need more experience. This is the necessary experience for level up of each level:
+
 * Level 1 = 3 Xp
 * Level 2 = 9 Xp
 * Level 3 = 10 Xp
@@ -79,7 +79,8 @@ You begin with three attempts, when these reach to zero you lose a life, of whic
 * Level 6 = 25 Xp
 * Level 7= Level Max
 
-
+But the thing doesn't end there, getting shoot doesn't mean dying. Luckily we have a health bar, which is divided into eight fragments. Each fragment means an opportunity before of being knocked down and lose a attempt. This increases the chances of survival but two hits in a row means lose a attempt automatically.
+Until losing a life you have a long way but don't trust because the game is dificult.
 
 
 
