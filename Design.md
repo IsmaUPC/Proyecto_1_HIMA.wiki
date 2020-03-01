@@ -40,7 +40,7 @@ Before every mission you have to prepare yourself or the enemy will destroy you 
 
 * F-200 Efreet: A beautiful jewel, seems so fragile to be real, but be careful, the most expensive airship in the game has the most powerful main shot and has the possibility to carry all special weapons. Max Level: 7
 
-Secondary Weapons:
+**Secondary Weapons:**
 * Bullpup: Missile cone dispersion for a wider range of damage
 
 * Phoenix: Guided missiles that follow the first enemy they encounter
