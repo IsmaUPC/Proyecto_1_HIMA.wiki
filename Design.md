@@ -82,7 +82,17 @@ You begin with three attempts, when these reach to zero you lose a life, of whic
 But the thing doesn't end there, getting shoot doesn't mean dying. Luckily we have a health bar, which is divided into eight fragments. Each fragment means an opportunity before of being knocked down and lose a attempt. This increases the chances of survival but two hits in a row means lose a attempt automatically.
 Until losing a life you have a long way but don't trust because the game is dificult.
 
+**Items:**
 
+There are four items:
+
+* Destroy Worlds: This object remove all enemies that at that moment are on the screen. ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/SPRITES/Item%201.png)
+
+* Experience Up: This object gives you 1 Xp. ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/SPRITES/Item%202.png)
+
+* Experience Up 3: This object gives you 3 Xp. ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/SPRITES/Item%203.png)
+
+* Unicorn: This object gives you electric shield and you are invincible for a few seconds. ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/SPRITES/Item%204.png)
 
 Describe the mechanics of how the player actually plays the game. What rules
 does the game implement? What objects need to be defined, what events need to be raised,
@@ -90,6 +100,7 @@ and what actions are fired for each event? It may be useful to break the objects
 subcategories - player character, 'non-player characters' (e.g. 'monsters'), room objects
 (walls, doors), scoring/health objects (treasure, fuel pellets, first aid kits etc.), controller
 objects etc.
+
 # Controls
 Describe the user controls and how these relate to user actions
 (keyboard/mouse/gamepad)
