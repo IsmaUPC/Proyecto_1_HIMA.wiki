@@ -1,13 +1,8 @@
 # Mood analysis
 
-El juego está hecho con Sprites de 16-bits, tanto en su parte de gameplay como en sus cinemáticas. El estilo está basado en el manga en el cual se basa: AREA 88
-Su universo está ambientado en un futuro cercano y utiliza elementos de la época conocidos como diferentes tipos de aviones y también muchos de los enemigos son de un aspecto próximo al de la realidad ya sean tanques o submarinos, aunque otros están mas inspirados en la ciencia ficción o versiones de tamaños desproporcionados de máquinas existentes.
+The game is made with 16bit sprites, both in gameplay and cinematics. It’s style is based on the manga/anime series Area 88. Area 88 universe is set in a near future and uses known elements from the time it came out as the airship models and the realistic accurate aspect of the different enemies like tanks or submarines while others are more inspired on science-fiction or disproportional versions of real machines.
 ## Covers
-La portada del juego en Japón era diferente a las del resto del mundo (como es habitual), en estas se utiliza una ilustración al estilo del manga en el que se basa y existen versiones del mismo con el mismo nombre, en cambio para el resto de países se tiene una portada más seria y genérica con una ilustración de un piloto de caza.
-El juego está hecho con Sprites de 16-bits, tanto en su parte de gameplay como en sus cinemáticas. El estilo está basado en el manga en el cual se basa: AREA 88
-Su universo está ambientado en un futuro cercano y utiliza elementos de la época conocidos como diferentes tipos de aviones y también muchos de los enemigos son de un aspecto próximo al de la realidad ya sean tanques o submarinos, aunque otros están mas inspirados en la ciencia ficción o versiones de tamaños desproporcionados de máquinas existentes.
-Covers
-La portada del juego en Japón era diferente a las del resto del mundo (como es habitual), en estas se utiliza una ilustración al estilo del manga en el que se basa y existen versiones del mismo con el mismo nombre, en cambio para el resto de países se tiene una portada más seria y genérica con una ilustración de un piloto de caza.
+The cover art for the japanese version was different to the rest versions delivered to other countries (as usually), in this cover the ilustration follows the manga style fom Area 88. The others use a more formal and sober art style where we see a pilot inside his airship.
 
 ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Covers/Area88_Montage_LD.jpg)
 
