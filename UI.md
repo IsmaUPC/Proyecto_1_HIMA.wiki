@@ -101,6 +101,8 @@ And finally the credits and gratitudes.
 
 # **Spritesheet**
 
+**_Click [here](https://github.com/IsmaUPC/Proyecto_1_HIMA/tree/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG) to download sprites._**
+
 1. SCORE: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/SCORE.png)
 2. YOUR PERFILE: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Shin%20Kazama.png)![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Mickey%20Simon.png)![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/Greg%20Gates.png)
 3. LEVEL: ![](https://github.com/IsmaUPC/Proyecto_1_HIMA/blob/master/assets/wiki/Imagenes/Redimensiones%20IU/Sprites%20UI%20PNG/LEVEL.png)
