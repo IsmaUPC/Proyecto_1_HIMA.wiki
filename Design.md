@@ -102,8 +102,6 @@ subcategories - player character, 'non-player characters' (e.g. 'monsters'), roo
 objects etc.
 
 # Controls
-Describe the user controls and how these relate to user actions
-(keyboard/mouse/gamepad)
 
 Control is perfect, it responds with perfect accuracy and precision. The game lets us set-up the game buttons assignment for for main shot, secondary shot, and weapon changing. In this last aspect the game can cause some trouble due to the weapon amount we can carry, but you can pause the game and change weapon till you find the one you need, avoiding this type of failure but interrupting the game.
 
